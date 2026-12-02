@@ -1,8 +1,8 @@
-# PI220 — COMUNICACIÓN INSTITUCIONAL FORMAL
+PI220 — COMUNICACIÓN INSTITUCIONAL FORMAL
 
-## NOTIFICACIÓN DE CIRCUNSTANCIAS PERSONALES Y ADMINISTRATIVAS DE GRAVEDAD
+NOTIFICACIÓN DE CIRCUNSTANCIAS PERSONALES Y ADMINISTRATIVAS DE GRAVEDAD
 
-### SOLICITUD FORMAL DE INTERVENCIÓN, EVALUACIÓN INSTITUCIONAL Y PROTOCOLO DE COMUNICACIÓN RESTRINGIDA
+SOLICITUD FORMAL DE INTERVENCIÓN, EVALUACIÓN INSTITUCIONAL Y PROTOCOLO DE COMUNICACIÓN RESTRINGIDA
 
 **DESTINATARIO:** Jefatura Superior de Policía de Illes Balears  
 **ATENCIÓN:** Secretaría / Unidad competente / Atención al Ciudadano  
@@ -13,9 +13,7 @@
 **CLASIFICACIÓN:** Comunicación personal y administrativa confidencial  
 **PROTOCOLO DE COMUNICACIÓN:** EXCLUSIVAMENTE POR ESCRITO
 
----
-
-### I. OBJETO Y FINALIDAD DE LA COMUNICACIÓN
+I. OBJETO Y FINALIDAD DE LA COMUNICACIÓN
 
 Mediante el presente escrito, pongo formalmente en conocimiento de las autoridades competentes una situación personal y administrativa prolongada y de especial gravedad que está afectando directamente a mi estabilidad personal, mis condiciones básicas de vida, mi actividad profesional y mis posibilidades de acceso al empleo y alojamiento en Palma de Mallorca.
 
@@ -25,7 +23,9 @@ Por consiguiente, solicito formalmente la intervención dentro de las competenci
 
 Esta comunicación tiene por finalidad establecer un registro institucional verificable, documentado y sujeto a las garantías legales aplicables.
 
-### II. CIRCUNSTANCIAS COMUNICADAS
+
+II. CIRCUNSTANCIAS COMUNICADAS
+
 
 La situación que pongo en conocimiento de las autoridades comprende los siguientes aspectos:
 
@@ -40,7 +40,7 @@ Solicito expresamente que estas circunstancias sean examinadas en su conjunto y 
 
 Cualquier incidente adicional relacionado con la seguridad personal será descrito mediante una relación cronológica específica, diferenciando los hechos observados, los testimonios y las cuestiones pendientes de verificación.
 
-### III. PROTOCOLO DE COMUNICACIÓN RESTRINGIDA
+III. PROTOCOLO DE COMUNICACIÓN RESTRINGIDA
 
 Debido a las circunstancias actuales y a la falta de confianza suficiente en los mecanismos informales de comunicación, establezco expresamente las siguientes condiciones como protocolo solicitado para la tramitación inicial de este expediente.
 
@@ -72,7 +72,7 @@ Solicito que mis datos personales y la documentación aportada reciban el tratam
 
 Estas condiciones constituyen mis solicitudes expresas de comunicación y coordinación. Se entiende que los procedimientos legalmente obligatorios y las facultades de actuación de las autoridades continúan sujetos a la legislación vigente.
 
-### IV. ACTUACIONES INSTITUCIONALES SOLICITADAS
+IV. ACTUACIONES INSTITUCIONALES SOLICITADAS
 
 Solicito formalmente las siguientes actuaciones:
 
@@ -88,7 +88,7 @@ Solicito formalmente las siguientes actuaciones:
 
 En caso de que alguna de las actuaciones solicitadas no resulte procedente o no pueda ser atendida, solicito que se indiquen expresamente los motivos y el fundamento jurídico o procedimental correspondiente.
 
-### V. DOCUMENTACIÓN Y CONSERVACIÓN DE PRUEBAS
+V. DOCUMENTACIÓN Y CONSERVACIÓN DE PRUEBAS
 
 Manifiesto mi disposición a aportar un expediente documental organizado que podrá incluir:
 
@@ -100,7 +100,7 @@ Manifiesto mi disposición a aportar un expediente documental organizado que pod
 
 La ausencia de un documento determinado no deberá interpretarse automáticamente como falta de colaboración, dado que las dificultades para obtener o mantener documentación constituyen precisamente parte de las circunstancias cuya evaluación solicito.
 
-### VI. POSICIÓN FORMAL Y RESERVA DE DERECHOS
+VI. POSICIÓN FORMAL Y RESERVA DE DERECHOS
 
 Deseo dejar expresamente establecido que esta comunicación no constituye una petición informal de consideración personal ni una mera manifestación de disconformidad administrativa.
 
@@ -110,7 +110,7 @@ Solicito que esta comunicación sea tramitada con objetividad, respeto, confiden
 
 Me reservo expresamente el ejercicio de cuantos derechos y acciones administrativas o legales me correspondan, incluyendo la aportación posterior de documentación, la solicitud de asesoramiento jurídico independiente y la utilización de los mecanismos de revisión y reclamación legalmente establecidos.
 
-### VII. RESPUESTA Y CANAL DE NOTIFICACIÓN
+VII. RESPUESTA Y CANAL DE NOTIFICACIÓN
 
 Solicito que las comunicaciones iniciales relativas a este expediente se dirijan a:
 
@@ -122,7 +122,6 @@ Solicito acuse de recibo por escrito, identificación de la unidad responsable y
 
 La presente comunicación se formula con voluntad de colaboración institucional, sin renunciar a las garantías, derechos y mecanismos de protección reconocidos por el ordenamiento jurídico.
 
----
 
 **FIN DE LA COMUNICACIÓN INSTITUCIONAL**
 
