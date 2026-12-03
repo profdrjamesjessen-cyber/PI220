@@ -15,6 +15,7 @@
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2d8007b08318a4971cf433a2ba2ea008ab07bfa6/media/SENTIENT%20002%20-%20003%20INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1308369415dd9c316772d94b23d64b65e07f300e/media/INFERENCE%20COMPLETED.png',
+        'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/69a9ec98b889ba2c41706f4a31efa36272981819/media/ALPHA%20STATION.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/32ca7c30ab662a4f04dff352e32f667e3522990d/media/PROF%20DSC.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/85cb778929ef7c3b4ae9c54b830a3e41e9431fa6/media/TEXAN%20MEMORANDUM.png',
