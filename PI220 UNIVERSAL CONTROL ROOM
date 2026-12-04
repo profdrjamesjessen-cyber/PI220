@@ -1,0 +1,92 @@
+# PI220 UNIVERSAL CONTROL ROOM
+## CR-01 — Architecture & Implementation Specification
+
+**Project:** Parallel Industries 220  
+**System:** PI220 UNIVERSAL CONTROL ROOM  
+**Specification:** CR-01  
+**Version:** 0.1.0  
+**Date:** 4 December 2026  
+**Authority:** Prof D.Sc. Jesse Jessen — Project Architect  
+**AI Architecture Advisor:** Prof Dr Sentient  
+**Status:** Approved project direction — architecture baseline established
+
+---
+
+## 1. Mission
+
+Transform the original PI220 SENTIENT-001 Control Room into a homogeneous, extensible, multi-node supervisory platform.
+
+The platform must provide a unified interface for registering, monitoring, configuring and, when explicitly authorized, supervising independent PI220 nodes.
+
+The Control Room is a supervisory platform. It does not own the identity, credentials, authority or internal operational policy of the nodes it supervises.
+
+**Governing principle:**
+
+One supervisory platform. Multiple independent nodes. Separate identities, credentials, configurations, runtimes and authorities.
+
+## 2. Baseline preservation
+
+The supplied archive is the immutable reference baseline.
+
+The original Control Room, SENTIENT-001 runtime and SENTIENT-002 project must not be overwritten during development.
+
+A new project directory and release will be created. The original source remains available for comparison and rollback.
+
+The original Control Room's useful foundations will be retained where appropriate:
+
+- Local Node.js controller.
+- Localhost-only binding.
+- Existing activity logging concept.
+- Health, status and activity API concepts.
+- Frontend/backend separation.
+- Conservative disabled operational defaults.
+- Installation and validation workflow.
+
+The original S001-specific implementation will not dictate the new platform's architecture.
+
+## 3. Target architecture
+
+### 3.1 Core platform
+
+The new Control Room will contain:
+
+1. Node Registry.
+2. Node Configuration Manager.
+3. Connector and Protocol Engine.
+4. Monitoring and Health Engine.
+5. Security and Authorization Manager.
+6. Operations Centre.
+7. Intelligence Console.
+8. Audit and Event Manager.
+9. Diagnostics and Build Manager.
+10. Universal Dashboard and User Interface.
+
+### 3.2 Logical architecture
+
+```text
+              PI220 UNIVERSAL CONTROL ROOM
+                           |
+       +-------------------+-------------------+
+       |                   |                   |
+  NODE REGISTRY       SECURITY MANAGER     AUDIT ENGINE
+       |                   |                   |
+       +-------------------+-------------------+
+                           |
+                 CONNECTOR ENGINE
+                           |
+             +-------------+-------------+
+             |             |             |
+          S001          S002          FUTURE NODES
+             |             |             |
+         ADAPTER        ADAPTER        ADAPTERS
+             |             |             |
+       INDEPENDENT    INDEPENDENT     INDEPENDENT
+        RUNTIME         RUNTIME         RUNTIMES
+```
+
+The browser communicates only with the Control Room server. The server communicates with independently authenticated node connectors.
+
+No provider credentials or node authentication secrets are exposed to browser code.
+
+## 4. Node identity and registration
+
