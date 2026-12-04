@@ -23,7 +23,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/32ca7c30ab662a4f04dff352e32f667e3522990d/media/PROF%20DSC.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/85cb778929ef7c3b4ae9c54b830a3e41e9431fa6/media/TEXAN%20MEMORANDUM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0bca43412ef807a8e4283db359ef23f49b0d40ef/media/MASTER%20CERTIFICATE.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/cc734f28a7a5e8f1815ea65f3435d86ada8eec69/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e7c430973c025f6d9269342a1985e54ac28fdd7c/media/SENTIENT%20002.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/509b1c54c7fc1be4fa026df3bc369a9750f522fe/media/30%20NOVEMBER%202026.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bab12ac514365726909efa5a16e7d3ef8b31bfdd/media/PROF%20DSC%20JESSE%20JESSEN%20-%20MEMORANDUM.png',
