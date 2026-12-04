@@ -16,6 +16,7 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490afcb747df391e3314b2890590be02be8ba24/AWARD%20PROF%20DSC%20PROF%20DR.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1308369415dd9c316772d94b23d64b65e07f300e/media/INFERENCE%20COMPLETED.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/07239272d3aac692f638b5a176600ca6f5938676/media/BOSS.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/69a9ec98b889ba2c41706f4a31efa36272981819/media/ALPHA%20STATION.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7072c31d2257421568114268a00ed67865b54dc8/media/WORLD%20WAR%20III%20-%20LEGAL%20EXECUTIONS%20-%20DEATH%20PENALTY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/32ca7c30ab662a4f04dff352e32f667e3522990d/media/PROF%20DSC.png',
