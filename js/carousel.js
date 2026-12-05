@@ -18,7 +18,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0c7a3b55d9f8954c1ae188cdc2747343679c0a87/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PARALLEL%20INDUSTRIES%20220.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/58ae58d43d6fcb5bb621da3b637a145241d60c06/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
-        'https://github.com/profdrjamesjessen-cyber/PI220/d4f6092d61359c42981fca01f8b0430886ec4843/media/UPDATE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5b998a7327d6ebf0d56f4680a008d2bc42652c25/media/I%20CAN%20HEAR%20YOUR%20HEARTBEAT.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2fd42e0b68b40a579e16426504b7b4026750f504/media/PARALLEL%20INDUSTRIES%20220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/eba53a1792bc971eddc87ea614aadbdf23f70c19/media/INFERENCE.png', 
