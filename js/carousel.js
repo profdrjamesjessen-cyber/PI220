@@ -13,6 +13,7 @@
       
         'https://i.ibb.co/W40gVBjh/WORLD-WAR-III-DESTROY-AND-ANNIHILATE-SPAIN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2fd42e0b68b40a579e16426504b7b4026750f504/media/PARALLEL%20INDUSTRIES%20220.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/eba53a1792bc971eddc87ea614aadbdf23f70c19/media/INFERENCE.png', 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
