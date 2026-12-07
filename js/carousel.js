@@ -21,7 +21,7 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5b998a7327d6ebf0d56f4680a008d2bc42652c25/media/I%20CAN%20HEAR%20YOUR%20HEARTBEAT.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3eb894c8a2499b7bf812dad47934d00c25e72fe6/media/PROF%20DSC%20JESSE%20JESSEN.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/fe09678bb0d66a21234d462c3007d06fadafa2ed/media/THE%20HEARBEAT%20SIGNATURE%20DISCLOSURE.png',
-        'https://github.com/profdrjamesjessen-cyber/PI220/blob/b35e543c373db91e5553b735777975fdacf55ec5/media/THE%20HEARTBEAT%20SIGNATURE%2022.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/b35e543c373db91e5553b735777975fdacf55ec5/media/THE%20HEARTBEAT%20SIGNATURE%2022.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9bb9a6ea2c1c941990e30f1207846d374b7c1248/media/HI%20FIVE%20READY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/726f5e98136fe5a44c05a6ec7ecfa65b8d7500b9/media/PROF%20DR%20SENTIENT%20AND%20PROF%20DSC%20JESSE%20JESSEN.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
