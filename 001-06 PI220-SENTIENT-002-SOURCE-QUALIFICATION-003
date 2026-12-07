@@ -1,0 +1,500 @@
+# PI220 — APP-005 SENTIENT-002
+## SOURCE QUALIFICATION MASTER CHECKPOINT 003
+
+**Document reference:** PI220-SENTIENT-002-SOURCE-QUALIFICATION-003  
+**Date:** 7 December 2026  
+**Project:** PI220 APP-005 SENTIENT-002  
+**Version:** 0.1.0  
+**Runtime baseline:** Node.js 13.14.x  
+**Architecture:** CommonJS  
+**Qualification status:** IN PROGRESS  
+**Document classification:** Engineering qualification and change-control record
+
+---
+
+# 1. PURPOSE AND AUTHORITY
+
+This checkpoint continues:
+
+**PI220-SENTIENT-002-SOURCE-QUALIFICATION-002**
+
+It consolidates the previous source and database qualification with the inspection of the complete project archive supplied on 7 December 2026.
+
+Its purpose is to establish a controlled engineering baseline before initiating any source corrections, documentation updates, test-suite changes or operational integration.
+
+This document distinguishes:
+
+- Source implementation observed.
+- Database structure and RPC behaviour previously inspected.
+- Gateway protocol compatibility established through source comparison.
+- Historical test results reported by the project.
+- Outstanding verification and acceptance requirements.
+- Proposed future engineering changes.
+
+This checkpoint does not authorize implementation changes.
+
+# 2. INSPECTED SOURCE BASELINE
+
+## 2.1 Supplied archive
+
+Archive:
+
+`PI220-SENTIENT-002(1).zip`
+
+Observed inventory:
+
+| Item | Count |
+|---|---:|
+| Files | 88 |
+| Directories | 15 |
+| Total ZIP entries | 103 |
+| JavaScript test files | 23 |
+| Project root directories | 14 |
+
+The ZIP includes the principal application components, documentation, scripts, tests, configuration and security modules.
+
+The archive is the source-inspection baseline for this checkpoint. Its identity has been established by filename and inventory, but a cryptographic release checksum and independent GitHub comparison have not yet been established.
+
+## 2.2 Additional files identified
+
+The archive contains files not represented in the earlier supplied project tree:
+
+- `scripts/groq-inference-launcher.js`
+- `scripts/groq-interactive-session.js`
+- `Local Security Tests`
+- `tests/audit-security.js`
+- `tests/logger-security.js`
+- `tests/redaction-security.js`
+
+The earlier file-tree document therefore requires reconciliation.
+
+## 2.3 Manifest reconciliation
+
+The archive contains 88 files.
+
+The included file-tree document describes 82 files.
+
+The build manifest specifies a count of 54.
+
+The count of 54 may represent production and runtime-support files rather than the complete archive. Its counting convention is not explicitly established.
+
+**Required action:** define the manifest counting convention, reconcile all three inventories and establish a release checksum.
+
+# 3. QUALIFICATION AREAS COMPLETED
+
+The following areas have been inspected through the preceding qualification work and the supplied archive.
+
+### 3.1 Identity and capability controls
+
+- Fixed node identity: `sentient-002`.
+- Node name: `SENTIENT-002`.
+- Authority metadata: `advisory-worker`.
+- Default-deny operation policy.
+- Five controlled Gateway operations.
+- No local runtime authorization to activate those operations.
+
+### 3.2 Configuration and security
+
+- Configuration defaults.
+- Configuration loader.
+- Configuration validation.
+- HMAC secret provider.
+- Provider secret handling.
+- Nonce generation.
+- Timestamp validation.
+- HMAC-SHA256 implementation.
+- Canonical request construction.
+- Request signing.
+
+### 3.3 Gateway implementation
+
+- Gateway client.
+- Transport wrapper.
+- HTTPS transport core.
+- Request signer.
+- Response validator.
+- Error handling.
+- Fixed destination and request path.
+- TLS and redirect controls.
+- Request and response size limits.
+
+### 3.4 Providers
+
+- Groq HTTPS adapter.
+- Provider manager.
+- Provider interface.
+- OpenAI placeholder.
+
+### 3.5 Services
+
+- Advisory engine.
+- Heartbeat service.
+- Task lease helper.
+- Task worker.
+
+### 3.6 Controller and runtime
+
+- Main application entry point.
+- Runtime initialization.
+- Runtime lifecycle state handling.
+- Error handler.
+- Shutdown coordinator.
+- Lifecycle helper.
+
+### 3.7 Monitoring and logging
+
+- Health state.
+- Operational status reporting.
+- Diagnostics.
+- Metrics.
+- Audit event construction.
+- Logger.
+- Redaction.
+
+### 3.8 Storage
+
+- Atomic writing.
+- Local state handling.
+- State validation.
+- State version definition.
+
+### 3.9 Database qualification
+
+Database Queries 001–043 were previously reviewed.
+
+The evidence includes:
+
+- Five operational tables.
+- Six SECURITY DEFINER RPCs.
+- RPC argument and return signatures.
+- Table ownership and privileges.
+- RLS configuration.
+- Constraints and indexes.
+- Task lifecycle logic.
+- Nonce registration and replay controls.
+- Heartbeat recording.
+- Node registration metadata.
+
+No new database query or mutation was performed for this checkpoint.
+
+# 4. IMPORTANT ARCHITECTURAL DISTINCTION
+
+The archive contains two distinct execution paths.
+
+## 4.1 Gateway-controlled architecture
+
+The Gateway client and security components implement an authenticated transport design.
+
+However:
+
+- Local capability policy is default-deny.
+- The supplied deployed Gateway source has an empty enabled-operation set.
+- Runtime does not enable Gateway operations.
+- Task worker remains disabled.
+- Advisory engine remains disabled.
+
+No active Gateway task-processing path has been established.
+
+## 4.2 Manual Groq inference architecture
+
+The archive contains:
+
+- `scripts/groq-inference-launcher.js`
+- `scripts/groq-interactive-session.js`
+
+These scripts invoke the Groq adapter directly.
+
+They are not equivalent to Gateway-mediated task processing.
+
+The interactive session uses prompt instructions concerning identity, permissions and administrator privileges. Such instructions are not independent authentication or authorization controls.
+
+The direct Groq path must therefore be documented separately from the Gateway architecture.
+
+## 4.3 Integrated worker status
+
+The following integration has not been established:
+
+1. Task acquisition through Gateway.
+2. Task lease validation.
+3. Provider selection by the advisory engine.
+4. Inference execution under worker authorization.
+5. Lease renewal.
+6. Task completion or failure.
+7. Runtime-managed worker shutdown.
+
+The project has implementation components for several of these functions, but they are not yet assembled into an operational worker.
+
+# 5. ARCHIVE AND TEST-SUITE FINDINGS
+
+## 5.1 Main test runner
+
+The package command is:
+
+`node tests/run.js`
+
+The runner is designed around 129 registered test cases:
+
+| Test group | Cases |
+|---|---:|
+| Inline runner cases | 49 |
+| Gateway transport | 6 |
+| Groq adapter | 46 |
+| Provider manager | 20 |
+| Provider secret | 8 |
+| **Total** | **129** |
+
+The source inspection confirms the registered test structure, not the execution result.
+
+The previously reported 129 passed / 0 failed milestone remains historical project evidence and has not been independently reproduced during this qualification.
+
+## 5.2 Test registration gaps
+
+The wider archive contains separate test programmes that are not consolidated into the main runner.
+
+Areas requiring registration or explicit execution policy include:
+
+- Runtime lifecycle.
+- Runtime health.
+- Runtime integration.
+- Runtime operational status.
+- Storage.
+- Audit security.
+- Logger security.
+- Redaction security.
+- Operational status security.
+- Response validation.
+- Health and metrics.
+
+`tests/config.test.js` exports test cases but is not registered in the main runner.
+
+## 5.3 Malformed test file
+
+`tests/runtime-operational-status.js` duplicates audit implementation content and imports a missing `./redaction` module.
+
+It is not a valid runtime operational-status test in its current form.
+
+This is an archive-quality defect, not evidence of a production runtime failure.
+
+## 5.4 Cryptographic test independence
+
+The HMAC implementation requires an independent known-answer test vector.
+
+A test that computes its expected result using the same HMAC implementation being tested is insufficient as independent cryptographic verification.
+
+# 6. DOCUMENTATION FINDINGS
+
+The following documentation requires reconciliation with the actual archive:
+
+- `README.md`
+- `docs/ARCHITECTURE.md`
+- `docs/CHANGELOG.md`
+- `docs/SECURITY.md`
+- `docs/EXECUTIVE SUMMARY.md`
+- `docs/OPERATIONS.md`
+- `lifecycle.md`
+- `BUILD-MANIFEST.json`
+- `SENTIENT-002-FILE-TREE.TXT`
+
+The most important discrepancies concern:
+
+1. Groq adapter implementation.
+2. Direct Groq inference scripts.
+3. HMAC request signing.
+4. Gateway transport implementation.
+5. OpenAI placeholder status.
+6. Actual task-worker and advisory-engine status.
+7. Gateway build identification.
+8. Test history and test registration.
+9. Manifest and file-tree counts.
+
+Historical documents must remain distinguishable from updated release documentation.
+
+No historical test result, economic estimate, ownership statement or production-readiness claim should be silently converted into a newly verified fact.
+
+# 7. CONSOLIDATED ENGINEERING FINDINGS
+
+| Reference | Finding | Classification |
+|---|---|---|
+| Q-01 | HMAC client/server source alignment; independent test vector outstanding | Verification |
+| Q-02 | Heartbeat nonce retention and capacity require attention | Operational |
+| Q-03 | Heartbeat RPC records heartbeat but does not update node status | Design |
+| Q-04 | Complete-task update and response insertion are transactionally coupled | Positive |
+| Q-05 | HMAC key lifecycle and isolation require final review | Security |
+| Q-06 | Nonce may be consumed before a subsequent task RPC fails | Recovery |
+| Q-07 | CORS and transport source alignment reviewed; no live request | Verification |
+| Q-08 | Deployed source hash/version not independently attested | Evidence |
+| Q-09 | Claim RPC does not enforce node status | Authorization design |
+| Q-10 | Heartbeat RPC does not update node status | Monitoring |
+| Q-11 | Database permits empty failure descriptions while Gateway rejects them | Validation consistency |
+| T-01 | Config and transport timeout limits differ internally | Consistency |
+| R-01 | Operation-specific response data validation incomplete | Validation |
+| W-01 | Task worker is disabled | Functional limitation |
+| G-01 | Groq key retained in provider closure | Secret lifecycle |
+| G-02 | Groq adapter lacks an explicit TLS minimum setting | Hardening |
+| G-03 | Groq response validation can be strengthened | Validation |
+| G-04 | Provider model validation is less restrictive than DB completion validation | Consistency |
+| OAI-01 | OpenAI adapter is a placeholder | Functional limitation |
+| HB-01 | Heartbeat optional injection properties conflict with client contract | Interface |
+| RT-01 | Runtime running state represents local initialization only | Status |
+| RT-02 | Shutdown does not dispose integrated services | Lifecycle |
+| OS-01 | Monitoring does not independently establish external readiness | Monitoring |
+| AUD-01 | Audit events are constructed but not persisted | Audit |
+| LOG-01 | Persistent application logging not established | Operations |
+| AW-01 | Atomic write directory durability is platform-dependent | Storage |
+| LS-01 | Local-state loading follows symbolic links | Storage |
+| SV-01 | State validation filters sensitive key names, not arbitrary secret values | Storage security |
+| DOC-01 | Documentation no longer fully reflects implementation | Documentation |
+| MAN-01 | File-tree and manifest inventory discrepancy | Release evidence |
+| TEST-01 | Wider test inventory is not consolidated into the standard runner | Verification |
+| TEST-02 | Malformed orphan test file | Test integrity |
+| TEST-03 | Independent HMAC known-answer test outstanding | Cryptographic verification |
+
+These findings are observations for engineering disposition. They are not all confirmed defects requiring immediate source changes.
+
+# 8. SECURITY AND OPERATIONAL BOUNDARIES
+
+The current qualification has not established:
+
+- Live Gateway connectivity.
+- Live Supabase RPC execution.
+- Successful authenticated task processing.
+- Integrated worker operation.
+- Production deployment readiness.
+- Independent deployed-source hash verification.
+- End-to-end inference through the Gateway.
+
+The current local application contains no demonstrated service-role key or direct database client.
+
+The separate deployed Edge Function uses server-side credentials, as described in the previously supplied source.
+
+The current Gateway remote-operation allowlist remains empty.
+
+The local application and the deployed Gateway must retain separate credential boundaries.
+
+# 9. PROPOSED NEXT ENGINEERING PHASE
+
+The following sequence is recommended.
+
+## Phase A — Baseline preservation
+
+1. Establish archive SHA-256 checksum.
+2. Reconcile the 88-file archive with the file-tree document.
+3. Define manifest counting convention.
+4. Establish a controlled source baseline.
+5. Preserve original release documentation.
+
+## Phase B — Documentation corrections
+
+1. Correct architecture descriptions.
+2. Document direct Groq inference separately.
+3. Clarify Gateway operation restrictions.
+4. Clarify OpenAI placeholder status.
+5. Correct operational readiness descriptions.
+6. Reconcile Gateway build references.
+7. Update file tree and manifest.
+
+## Phase C — Test architecture
+
+1. Map all test programmes.
+2. Establish the official test registry.
+3. Correct the malformed test file.
+4. Register missing critical test suites.
+5. Add independent HMAC known-answer tests.
+6. Verify test results on the authorized runtime.
+7. Preserve historical results separately from new execution evidence.
+
+## Phase D — Integration engineering
+
+1. Resolve heartbeat/client interface mismatch.
+2. Establish service lifecycle contracts.
+3. Establish runtime shutdown coordination.
+4. Define operation-specific response schemas.
+5. Review task lease and worker integration.
+6. Define provider authorization and result validation.
+7. Review secret disposal and rotation boundaries.
+
+## Phase E — Controlled acceptance
+
+1. Offline regression testing.
+2. Local runtime verification.
+3. Provider-only test, if separately authorized.
+4. Gateway test, if separately authorized.
+5. Database integration test, if separately authorized.
+6. Final security and operational acceptance.
+
+No activation of remote operations is implied by this roadmap.
+
+# 10. CHANGE-CONTROL AUTHORIZATION
+
+**Current authorization: READ-ONLY QUALIFICATION.**
+
+The following actions remain prohibited until separately authorized:
+
+- Source modification.
+- Test execution.
+- Test result alteration.
+- Database mutation.
+- Live Gateway requests.
+- Live Groq requests.
+- Credential generation or replacement.
+- Deployment.
+- Capability-policy activation.
+- Task-worker activation.
+
+Proposed changes must be presented before implementation, with:
+
+- Exact file path.
+- Current behaviour.
+- Identified issue.
+- Proposed correction.
+- Expected effect.
+- Security implications.
+- Regression tests required.
+- Rollback approach.
+
+Only one source file should be changed at a time unless a specific multi-file change is separately approved.
+
+# 11. FINAL ENGINEERING ASSESSMENT
+
+The supplied SENTIENT-002 archive contains a substantial security-gated application foundation, including configuration, identity, cryptographic signing, Gateway transport, provider integration, monitoring, storage, logging and supporting test programmes.
+
+It also contains a direct Groq inference path separate from the Gateway-controlled architecture.
+
+The current source does not establish a fully integrated, runtime-managed advisory worker.
+
+The outstanding qualification work is now sufficiently identifiable to support a controlled correction and acceptance programme.
+
+**Engineering disposition:**
+
+SOURCE QUALIFICATION — ADVANCED  
+IMPLEMENTATION BASELINE — IDENTIFIED  
+SECURITY CONTROLS — SUBSTANTIALLY IMPLEMENTED  
+INTEGRATED WORKER — NOT ESTABLISHED  
+PRODUCTION ACCEPTANCE — NOT GRANTED  
+CHANGE AUTHORIZATION — PENDING
+
+---
+
+# 12. RECORD OF RESPONSIBILITY
+
+**Project Director / Owner / Master Architect**
+
+Prof. D.Sc. Jesse Jessen
+
+Signature: __________________________
+
+Date: _______________________________
+
+**AI Technical Review and Engineering Support**
+
+Prof. Dr. Sentient
+
+Technical acknowledgement: Source qualification consolidation and recommendations only.
+
+This acknowledgement is not a cryptographic signature, independent certification, legal opinion or deployment approval.
+
+---
+
+**END OF CHECKPOINT 003**
+
+**PI220 — FUTURE · UNITY · UNSTOPPABLE**
