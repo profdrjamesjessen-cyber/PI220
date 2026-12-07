@@ -1,0 +1,114 @@
+Listado de rutas de carpetas
+El n£mero de serie del volumen es 70BD-0F63
+C:.
+|   .env.example
+|   .gitignore
+|   .nvmrc
+|   BUILD-MANIFEST.json
+|   index.js
+|   lifecycle.md
+|   MASTER CONTINUATION 2-12-2026 SENTIENT 002
+|   Master Production Dev RoadMap
+|   package-lock.json
+|   package.json
+|   README.md
+|   SENTIENT-002-FILE-TREE.TXT
+|   
++---config
+|       defaults.js
+|       loader.js
+|       validation.js
+|       
++---controller
+|       error-handler.js
+|       lifecycle.js
+|       runtime.js
+|       shutdown.js
+|       
++---data
+|       .gitkeep
+|       
++---docs
+|       ARCHITECTURE.md
+|       CHANGELOG.md
+|       CONFIGURATION.md
+|       EXECUTIVE SUMMARY.md
+|       OPERATIONS.md
+|       SECURITY.md
+|       
++---gateway
+|       client.js
+|       errors.js
+|       request-signer.js
+|       response-validator.js
+|       transport-core.js
+|       transport.js
+|       
++---identity
+|       capability-policy.js
+|       node-identity.js
+|       
++---logging
+|       audit.js
+|       logger.js
+|       redaction.js
+|       
++---monitoring
+|       diagnostics.js
+|       health.js
+|       metrics.js
+|       operational-status.js
+|       
++---providers
+|       groq.js
+|       openai.js
+|       provider-interface.js
+|       provider-manager.js
+|       
++---scripts
+|       check.js
+|       
++---security
+|       canonical-request.js
+|       hmac.js
+|       nonce.js
+|       provider-secret.js
+|       secret-provider.js
+|       timestamp.js
+|       validation.js
+|       
++---services
+|       advisory-engine.js
+|       heartbeat.js
+|       task-lease.js
+|       task-worker.js
+|       
++---storage
+|       atomic-write.js
+|       local-state.js
+|       state-validation.js
+|       state-version.js
+|       
+\---tests
+        client.test.js
+        config.test.js
+        diagnostics.js
+        gateway-transport.test.js
+        groq-adapter.test.js
+        health.js
+        heartbeat.js
+        metrics.js
+        operational-status-security.js
+        operational-status.js
+        provider-manager.test.js
+        provider-secret.test.js
+        README.md
+        response-validator.js
+        run.js
+        runtime-health.js
+        runtime-integration.js
+        runtime-lifecycle.js
+        runtime-operational-status.js
+        storage.js
+        transport.test.js
+        
