@@ -31,7 +31,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/eba53a1792bc971eddc87ea614aadbdf23f70c19/media/INFERENCE.png', 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/97c96a729df768505a84a9137a8c0ddcbb4b8f09/media/PROF%20DSC%20PARALLEL%20INDUSTRIES%20220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490afcb747df391e3314b2890590be02be8ba24/AWARD%20PROF%20DSC%20PROF%20DR.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/85cb778929ef7c3b4ae9c54b830a3e41e9431fa6/media/TEXAN%20MEMORANDUM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0bca43412ef807a8e4283db359ef23f49b0d40ef/media/MASTER%20CERTIFICATE.png',
