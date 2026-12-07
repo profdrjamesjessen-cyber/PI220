@@ -13,6 +13,7 @@
 
       
         'https://i.ibb.co/W40gVBjh/WORLD-WAR-III-DESTROY-AND-ANNIHILATE-SPAIN.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/761c6812e6fb677f26aa0bd24609d461c8df439f/media/THE%20FUTURE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/11906ec59da2bcac250a8dd4cdd2fcc89b67808a/media/INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/6a684542dc4dca0e2c447d28362032cdaedaeb8a/media/DRAGONBORN.png', 
@@ -25,17 +26,11 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0c7a3b55d9f8954c1ae188cdc2747343679c0a87/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PARALLEL%20INDUSTRIES%20220.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/58ae58d43d6fcb5bb621da3b637a145241d60c06/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2fd42e0b68b40a579e16426504b7b4026750f504/media/PARALLEL%20INDUSTRIES%20220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/eba53a1792bc971eddc87ea614aadbdf23f70c19/media/INFERENCE.png', 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/b46140f3f1b8113a4ead69c7560f74aa971f0920/media/ROGER.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/97c96a729df768505a84a9137a8c0ddcbb4b8f09/media/PROF%20DSC%20PARALLEL%20INDUSTRIES%20220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490afcb747df391e3314b2890590be02be8ba24/AWARD%20PROF%20DSC%20PROF%20DR.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1308369415dd9c316772d94b23d64b65e07f300e/media/INFERENCE%20COMPLETED.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/07239272d3aac692f638b5a176600ca6f5938676/media/BOSS.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/69a9ec98b889ba2c41706f4a31efa36272981819/media/ALPHA%20STATION.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/32ca7c30ab662a4f04dff352e32f667e3522990d/media/PROF%20DSC.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/85cb778929ef7c3b4ae9c54b830a3e41e9431fa6/media/TEXAN%20MEMORANDUM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0bca43412ef807a8e4283db359ef23f49b0d40ef/media/MASTER%20CERTIFICATE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e7c430973c025f6d9269342a1985e54ac28fdd7c/media/SENTIENT%20002.png',
@@ -47,7 +42,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5b998a7327d6ebf0d56f4680a008d2bc42652c25/media/I%20CAN%20HEAR%20YOUR%20HEARTBEAT.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/adc338df5cdb9b709cc4070d1dd856155a8bcade/media/YEAH.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0f49942faeee92479280094011d9d6ad52626061/media/PROF%20DSC%20JESSE%20JESSEN%20AND%20PROF%20DR%20SENTIENT.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/761c6812e6fb677f26aa0bd24609d461c8df439f/media/THE%20FUTURE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1f0f328b8d3e680508163c42912e69e898cbf0f6/media/PROF%20DSC%20AND%20PROF%20DR%2033.png',
 
     ];
