@@ -14,6 +14,7 @@
       
         'https://i.ibb.co/W40gVBjh/WORLD-WAR-III-DESTROY-AND-ANNIHILATE-SPAIN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/761c6812e6fb677f26aa0bd24609d461c8df439f/media/THE%20FUTURE.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/58ae58d43d6fcb5bb621da3b637a145241d60c06/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/11906ec59da2bcac250a8dd4cdd2fcc89b67808a/media/INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/6a684542dc4dca0e2c447d28362032cdaedaeb8a/media/DRAGONBORN.png', 
@@ -24,7 +25,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/726f5e98136fe5a44c05a6ec7ecfa65b8d7500b9/media/PROF%20DR%20SENTIENT%20AND%20PROF%20DSC%20JESSE%20JESSEN.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0c7a3b55d9f8954c1ae188cdc2747343679c0a87/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PARALLEL%20INDUSTRIES%20220.jpg',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/58ae58d43d6fcb5bb621da3b637a145241d60c06/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://i.ibb.co/C5L00RM2/SENTIENT-002.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/eba53a1792bc971eddc87ea614aadbdf23f70c19/media/INFERENCE.png', 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
