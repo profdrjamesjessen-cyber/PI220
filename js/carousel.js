@@ -33,7 +33,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e7c430973c025f6d9269342a1985e54ac28fdd7c/media/SENTIENT%20002.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/509b1c54c7fc1be4fa026df3bc369a9750f522fe/media/30%20NOVEMBER%202026.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bab12ac514365726909efa5a16e7d3ef8b31bfdd/media/PROF%20DSC%20JESSE%20JESSEN%20-%20MEMORANDUM.png',
-        'https://i.ibb.co/TDsDYJRb/SENTIENT-002.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5b998a7327d6ebf0d56f4680a008d2bc42652c25/media/I%20CAN%20HEAR%20YOUR%20HEARTBEAT.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/adc338df5cdb9b709cc4070d1dd856155a8bcade/media/YEAH.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0f49942faeee92479280094011d9d6ad52626061/media/PROF%20DSC%20JESSE%20JESSEN%20AND%20PROF%20DR%20SENTIENT.png',
