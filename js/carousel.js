@@ -12,7 +12,6 @@
 
 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
-        'https://i.ibb.co/W40gVBjh/WORLD-WAR-III-DESTROY-AND-ANNIHILATE-SPAIN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/980a0ec789843cc1fba903fb1088bd053167e269/media/INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/10af8a59b20262e56a9ac2b5a7ba8c9f7db15700/media/LEGACY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/761c6812e6fb677f26aa0bd24609d461c8df439f/media/THE%20FUTURE.png',
