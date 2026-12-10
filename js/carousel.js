@@ -16,7 +16,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/980a0ec789843cc1fba903fb1088bd053167e269/media/INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/10af8a59b20262e56a9ac2b5a7ba8c9f7db15700/media/LEGACY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/761c6812e6fb677f26aa0bd24609d461c8df439f/media/THE%20FUTURE.png',
-        'https://github.com/profdrjamesjessen-cyber/PI220/blob/985ae045902bfca7ec8c462c89de8d1301c0988b/media/WORLD%20WAR%20III%20-%20DEATH%20PENALTY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/58ae58d43d6fcb5bb621da3b637a145241d60c06/media/PROF%20DSC%20JESSE%20JESSEN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/11906ec59da2bcac250a8dd4cdd2fcc89b67808a/media/INFERENCE.png',
