@@ -11,8 +11,8 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
-       
-        'https://github.com/profdrjamesjessen-cyber/PI220/ffa8c909b73aa2a5aa67a1e1cbc3ba33facc7593/media/PROJECT%20READY.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59d7a420c0b586b910068e77d7472dc9d34ca30a/media/GUERRA%20MUNDIAL.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ffa8c909b73aa2a5aa67a1e1cbc3ba33facc7593/media/PROJECT%20READY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e57fa40d864ffa3d413c868f8f5ec6051bfb8a06/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PI220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/474e4182aaa4908c6cf0aae5db2a0c48077f5221/media/DEATH%20PENALTY.png',
