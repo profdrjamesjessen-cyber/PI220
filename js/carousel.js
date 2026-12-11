@@ -14,6 +14,7 @@
 
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e57fa40d864ffa3d413c868f8f5ec6051bfb8a06/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PI220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/474e4182aaa4908c6cf0aae5db2a0c48077f5221/media/DEATH%20PENALTY.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/f09820d9bb0d8dfa0731bfec6b8ce30e5044db4a/media/DEATH%20PENALTY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0839ba982417a189be84242fc2398fe79815b2b3/media/PROF%20DSC%20JESSE%20JESEN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9c568a0314c65f8be79b799642931e4dc14462ef/media/PI220.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
