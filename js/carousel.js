@@ -10,7 +10,8 @@
 
     window.PI220_CAROUSEL_IMAGES = [
 
-
+       
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59d7a420c0b586b910068e77d7472dc9d34ca30a/media/GUERRA%20MUNDIAL.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ffa8c909b73aa2a5aa67a1e1cbc3ba33facc7593/media/PROJECT%20READY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
