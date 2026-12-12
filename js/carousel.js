@@ -12,11 +12,10 @@
 
        
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/8ccedf242b9ddbb03abb0324fb70f4c07dd2f316/media/PROF%20DSC%20JESSE%20JESSEN%20-%20INFERENCE.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59d7a420c0b586b910068e77d7472dc9d34ca30a/media/GUERRA%20MUNDIAL.png',
+        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ffa8c909b73aa2a5aa67a1e1cbc3ba33facc7593/media/PROJECT%20READY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/e57fa40d864ffa3d413c868f8f5ec6051bfb8a06/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PI220.png',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/474e4182aaa4908c6cf0aae5db2a0c48077f5221/media/DEATH%20PENALTY.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59961eda1ca3d5d1cf7265417910e444b57cbb80/media/PROF%20DSC%20JJ.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0839ba982417a189be84242fc2398fe79815b2b3/media/PROF%20DSC%20JESSE%20JESEN.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9c568a0314c65f8be79b799642931e4dc14462ef/media/PI220.png',
@@ -36,7 +35,6 @@
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/726f5e98136fe5a44c05a6ec7ecfa65b8d7500b9/media/PROF%20DR%20SENTIENT%20AND%20PROF%20DSC%20JESSE%20JESSEN.jpg',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/83ae0d0dce35dbf8dc45a14f789aeb7a01a4368e/media/DIE%20HARD.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0c7a3b55d9f8954c1ae188cdc2747343679c0a87/media/PROF%20DSC%20JESSE%20JESSEN%20-%20PARALLEL%20INDUSTRIES%20220.jpg',
-        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3376f51206f60e7e96eb057d4839b61253976823/media/UNIVERSAL%20CONTROL%20ROOM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490afcb747df391e3314b2890590be02be8ba24/AWARD%20PROF%20DSC%20PROF%20DR.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/85cb778929ef7c3b4ae9c54b830a3e41e9431fa6/media/TEXAN%20MEMORANDUM.png',
         'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0bca43412ef807a8e4283db359ef23f49b0d40ef/media/MASTER%20CERTIFICATE.png',
