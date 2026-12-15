@@ -246,7 +246,7 @@ function addTaskButton(id, title) {
                 permissions: "fullscreen"
             },
 
-                       ,
+                       
             documents: {
                 name: "PI220 DOCUMENTS · APP-006",
                 url: "https://profdrjamesjessen-cyber.github.io/PI220-DOCUMENTS/",
