@@ -101,13 +101,21 @@ system: {
                     '<span class="pi220-folder-action">OPEN APPLICATION →</span>' +
                 '</button>' +
 
+       
+                '<button type="button" class="pi220-app-folder" data-launch-app="documents">' +
+                    '<span class="pi220-folder-icon">▤</span>' +
+                    '<span class="pi220-folder-name">PI220 DOCUMENTS</span>' +
+                    '<span class="pi220-folder-meta">APP-006 · DOCUMENT MANAGEMENT</span>' +
+                    '<span class="pi220-folder-action">OPEN APPLICATION →</span>' +
+                '</button>' +
+
 
        
             '</div>' +
 
             '<div class="wm-status-row">' +
                 '<span class="wm-status-dot"></span>' +
-                ' SYSTEM CONTROL ACTIVE · 05 APPLICATIONS REGISTERED' +
+                ' SYSTEM CONTROL ACTIVE · 06 APPLICATIONS REGISTERED' +
             '</div>' +
         '</div>' +
 
@@ -236,7 +244,15 @@ function addTaskButton(id, title) {
                 name: "PI220 NETWORK · APP-005",
                 url: "https://profdrjamesjessen-cyber.github.io/PI220-NETWORK/",
                 permissions: "fullscreen"
+            },
+
+                       ,
+            documents: {
+                name: "PI220 DOCUMENTS · APP-006",
+                url: "https://profdrjamesjessen-cyber.github.io/PI220-DOCUMENTS/",
+                permissions: "fullscreen"
             }
+           
         };
 
         host.querySelectorAll("[data-launch-app]").forEach(function (launch) {
