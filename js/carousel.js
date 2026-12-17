@@ -11,8 +11,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
        
-        
-'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/21ffed6b5c806327ee2a9c9bce550f8483cf3f99/media/communications/CUTDOWN.png',        
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ff61477583d30540fd89f8261e1762c4df44133/media/communications/ONGOING.png',
       
        
         
