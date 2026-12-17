@@ -12,8 +12,8 @@
 
        
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ff61477583d30540fd89f8261e1762c4df44133/media/communications/ONGOING.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/cd72252c6a6bbd5da3f01fa189840fe71468edc2/media/communications/NUCLEAR%20ATTACK.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9448567e5c772b12415b97b968480fece29a4e5d/media/communications/PARALLEL%20INDUSTRIES%20220.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/093687909f88d7122a787ddca8d9dd7e7013179b/media/communications/LEGAL%20EXECUTIONS.png',
        
         
     ];
