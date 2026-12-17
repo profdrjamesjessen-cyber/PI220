@@ -12,6 +12,7 @@
 
        
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ff61477583d30540fd89f8261e1762c4df44133/media/communications/ONGOING.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9448567e5c772b12415b97b968480fece29a4e5d/media/communications/PARALLEL%20INDUSTRIES%20220.png',
       
        
         
