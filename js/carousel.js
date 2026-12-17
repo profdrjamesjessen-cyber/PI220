@@ -15,7 +15,9 @@
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/808559f4ff6b85c761012643dc9b26426dbcb675/media/communications/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5269ffa2264fcfd8a7c39451f3ffdaa57bfaf41/media/communications/WORLD%20WAR%20III.png',        
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9b080453a57600cb1df690395b46810fec384668/media/communications/PARALLEL%20INDUSTRIES%20220%20AC.png',
-    
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/f9b2b5247e3f9a81964142631c7d31a7620bea18/media/communications/MATANZA.png',
+
+       
     ];
 
     var ROTATION_INTERVAL = 10000;
