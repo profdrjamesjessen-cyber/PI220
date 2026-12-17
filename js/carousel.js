@@ -12,7 +12,6 @@
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c27168aecd9d8adf558346859b9891ae128c6dce/media/communications/PARALLEL%20INDUSTRIES%20220%20AA.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/808559f4ff6b85c761012643dc9b26426dbcb675/media/communications/PARALLEL%20INDUSTRIES%20220.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ff61477583d30540fd89f8261e1762c4df44133/media/communications/ONGOING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5269ffa2264fcfd8a7c39451f3ffdaa57bfaf41/media/communications/WORLD%20WAR%20III.png',        
   
     
