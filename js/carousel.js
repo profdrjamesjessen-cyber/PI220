@@ -10,7 +10,8 @@
 
     window.PI220_CAROUSEL_IMAGES = [
 
-       
+
+       'https://github.com/profdrjamesjessen-cyber/PI220/blob/808559f4ff6b85c761012643dc9b26426dbcb675/media/communications/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ff61477583d30540fd89f8261e1762c4df44133/media/communications/ONGOING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0889c9b0d42d1cb1e6050f918462c2369bd0c5101/media/communications/WORLD%20WAR%20III.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/cd72252c6a6bbd5da3f01fa189840fe71468edc2/media/communications/NUCLEAR%20ATTACK.png',
