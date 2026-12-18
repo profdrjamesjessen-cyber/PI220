@@ -11,6 +11,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/fdc2ae4639ebc92af72d092da1330f7db0de0f30/media/SCREENSAVER.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5bfc6637facb97980a0ff7c41cada8bfdfe8720f/media/visual/DAY-Z.jpg',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/24acd3c44d61a4f3e575c2d464e06de48e2698cd/media/temporal/LEGAL%20EXECUTIONS%20-%20MASS%20EXECUTION%20SENTENCE.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bee2eccc12d125f99c5be2e1c6a252746beedc03/media/temporal/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/f9456f4caf2e8e0c0e4504e5384dfbdd8386bb77/media/temporal/LOCAL%20INFERENCE.png',
