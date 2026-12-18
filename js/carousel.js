@@ -11,8 +11,8 @@
     window.PI220_CAROUSEL_IMAGES = [
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/fdc2ae4639ebc92af72d092da1330f7db0de0f30/media/SCREENSAVER.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bee2eccc12d125f99c5be2e1c6a252746beedc03/media/temporal/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2eaf3403c94642e31b43ba56d9261e4cd64115cf/media/temporal/LEGAL%20EXECUTIONS.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bee2eccc12d125f99c5be2e1c6a252746beedc03/media/temporal/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/f9456f4caf2e8e0c0e4504e5384dfbdd8386bb77/media/temporal/LOCAL%20INFERENCE.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ea56cdbab4187fb487e51808ab0486b859f3b44c/media/temporal/LOCAL%20INFERENCE%20UPGRADING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
