@@ -11,6 +11,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/fdc2ae4639ebc92af72d092da1330f7db0de0f30/media/SCREENSAVER.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d2806af49ce3db85fefaecdd8fb5ec54e97a945b/media/temporal/LOCAL%20INFERENCE.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5269ffa2264fcfd8a7c39451f3ffdaa57bfaf41/media/communications/WORLD%20WAR%20III.png',        
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/02d6c3da1c2535eae1edb3545c8e662c4812444c/media/temporal/WORKING.png',
