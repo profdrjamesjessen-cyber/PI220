@@ -19,7 +19,7 @@
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ea56cdbab4187fb487e51808ab0486b859f3b44c/media/temporal/LOCAL%20INFERENCE%20UPGRADING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5269ffa2264fcfd8a7c39451f3ffdaa57bfaf41/media/communications/WORLD%20WAR%20III.png',        
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/02d6c3da1c2535eae1edb3545c8e662c4812444c/media/temporal/WORKING.png',
+   
        
     ];
 
