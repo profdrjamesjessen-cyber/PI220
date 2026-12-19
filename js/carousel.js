@@ -13,13 +13,8 @@
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3885959162cf8198765dcaeb2cdee85da9cd9186/media/visual/PROF%20DSC%20JESSE%20JESSEN%20TODAY.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/a314b323a871c2e5171cb75b5f1366378ca6d533/media/temporal/QUALIFICATION%20TEST.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5bfc6637facb97980a0ff7c41cada8bfdfe8720f/media/visual/DAY-Z.jpg',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/24acd3c44d61a4f3e575c2d464e06de48e2698cd/media/temporal/LEGAL%20EXECUTIONS%20-%20MASS%20EXECUTION%20SENTENCE.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/bee2eccc12d125f99c5be2e1c6a252746beedc03/media/temporal/PARALLEL%20INDUSTRIES%20220.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/f9456f4caf2e8e0c0e4504e5384dfbdd8386bb77/media/temporal/LOCAL%20INFERENCE.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ea56cdbab4187fb487e51808ab0486b859f3b44c/media/temporal/LOCAL%20INFERENCE%20UPGRADING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5269ffa2264fcfd8a7c39451f3ffdaa57bfaf41/media/communications/WORLD%20WAR%20III.png',        
+         
    
        
     ];
