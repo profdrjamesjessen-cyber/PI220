@@ -1,6 +1,7 @@
 
 
 
+
 /* PI220 MEDIA EXPLORER — SINGLE IMAGE CAROUSEL
    Image library restored from the original PI220 carousel source.
    Add or remove direct ImgBB image URLs in PI220_CAROUSEL_IMAGES below.
@@ -11,6 +12,8 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
+
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/652dc4eb769169df558e2e3db76ab352fa83a3e8/media/visual/PI220%20SHA-256%20VALIDATOR.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c27ad8a2f1d1f39806033d3e1ecca63aa8f7d847/media/visual/UPDATED.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ba40b83b19e136b9151b01cbcdd0df7a8eae3d67/media/visual/PATRIOTIC%20ACT.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490d74ddc260c159f2040f376cdf841ed49965a/media/visual/PARALLEL%20INDUSTRIES%20220.png',
