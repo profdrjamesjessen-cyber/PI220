@@ -12,8 +12,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
-       
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ba40b83b19e136b9151b01cbcdd0df7a8eae3d67/media/visual/PATRIOTIC%20ACT.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0065431f4a00eaa5d47734cc742282fbe5291a8b/media/visual/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c27ad8a2f1d1f39806033d3e1ecca63aa8f7d847/media/visual/UPDATED.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/652dc4eb769169df558e2e3db76ab352fa83a3e8/media/visual/PI220%20SHA-256%20VALIDATOR.png',
