@@ -15,6 +15,7 @@
 
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/68202fb8a42209f918a098c59af8dd8c2e4acd56/media/visual/CLEARED.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59862f089e81c855c81e1b4464713870cea08bf1/media/visual/PROF%20DSC.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9008cacdda5eb6f7d5f3f8a955b404eec95bdaf9/media/visual/PI220-DOCUMENTS.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3b5d1fcce29511824e659bae1220bd168cabba47/media/visual/PROF%20DSC%20JESSE%20JESSEN%20-%20MICROSOFT.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2a2292033f8dbd099aef5656bf17e491434e3393/media/visual/APC%20NETWORK.png',
