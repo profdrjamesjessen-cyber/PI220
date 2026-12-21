@@ -12,6 +12,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7b1daeedc1f6b56ccc31f76d1585a994e49bca5d/media/visual/APC%20NETWORK.jpg',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2a2292033f8dbd099aef5656bf17e491434e3393/media/visual/APC%20NETWORK.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3b5d1fcce29511824e659bae1220bd168cabba47/media/visual/PROF%20DSC%20JESSE%20JESSEN%20-%20MICROSOFT.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/992e0294b20913f45f44e73ca98b996c5bdc7f19/media/communications/EMAIL.png',
