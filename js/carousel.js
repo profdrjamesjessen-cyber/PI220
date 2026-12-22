@@ -2,6 +2,7 @@
 
 
 
+
 /* PI220 MEDIA EXPLORER — SINGLE IMAGE CAROUSEL
    Image library restored from the original PI220 carousel source.
    Add or remove direct ImgBB image URLs in PI220_CAROUSEL_IMAGES below.
@@ -12,22 +13,19 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
-
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c98b8b261f0ce2b912e0de76facefbbcb7a77fbb/media/visual/ONGOING.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3b5d1fcce29511824e659bae1220bd168cabba47/media/visual/PROF%20DSC%20JESSE%20JESSEN%20-%20MICROSOFT.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/992e0294b20913f45f44e73ca98b996c5bdc7f19/media/communications/EMAIL.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0065431f4a00eaa5d47734cc742282fbe5291a8b/media/visual/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ac5eaf27cc7cc2b6d776f4a21a48c3fc16105a5/media/visual/WORLD%20WAR%20III.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/676be4352db28dfcc1540e562b96ab0e671fbe87/media/visual/ONGOING.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59862f089e81c855c81e1b4464713870cea08bf1/media/visual/PROF%20DSC.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7c2891fe2988141378e484ee2756445e3337fe7c/media/visual/WORLD-WAR-III-TOTAL-WAR-AGAINST-SPAIN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7c2891fe2988141378e484ee2756445e3337fe7c/media/visual/WORLD-WAR-III-NUCLEAR-WAR.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/68202fb8a42209f918a098c59af8dd8c2e4acd56/media/visual/CLEARED.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/59862f089e81c855c81e1b4464713870cea08bf1/media/visual/PROF%20DSC.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/9008cacdda5eb6f7d5f3f8a955b404eec95bdaf9/media/visual/PI220-DOCUMENTS.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3b5d1fcce29511824e659bae1220bd168cabba47/media/visual/PROF%20DSC%20JESSE%20JESSEN%20-%20MICROSOFT.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/2a2292033f8dbd099aef5656bf17e491434e3393/media/visual/APC%20NETWORK.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7b1daeedc1f6b56ccc31f76d1585a994e49bca5d/media/visual/APC%20NETWORK.jpg',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/992e0294b20913f45f44e73ca98b996c5bdc7f19/media/communications/EMAIL.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0065431f4a00eaa5d47734cc742282fbe5291a8b/media/visual/PROF%20DSC%20JESSE%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3c32f05bcbfdb686bb88a1c06c11b8c763717a15/media/PROF%20DSC%20JESSE%20JESSEN.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c27ad8a2f1d1f39806033d3e1ecca63aa8f7d847/media/visual/UPDATED.png',
-       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/652dc4eb769169df558e2e3db76ab352fa83a3e8/media/visual/PI220%20SHA-256%20VALIDATOR.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/0b24a8d338edbfc3e571db8f0be11d4fd033d7f0/media/visual/NEO%20CORE%20NODE.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7490d74ddc260c159f2040f376cdf841ed49965a/media/visual/PARALLEL%20INDUSTRIES%20220.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3885959162cf8198765dcaeb2cdee85da9cd9186/media/visual/PROF%20DSC%20JESSE%20JESSEN%20TODAY.png',
