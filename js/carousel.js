@@ -13,6 +13,8 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
+
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/6174407fe165b127d1fdae0a00fac691d8b322b6/media/visual/prof%20dsc%20xyz.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/c98b8b261f0ce2b912e0de76facefbbcb7a77fbb/media/visual/ONGOING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/3b5d1fcce29511824e659bae1220bd168cabba47/media/visual/PROF%20DSC%20JESSE%20JESSEN%20-%20MICROSOFT.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/992e0294b20913f45f44e73ca98b996c5bdc7f19/media/communications/EMAIL.png',
