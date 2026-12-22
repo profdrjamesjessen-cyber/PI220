@@ -14,6 +14,7 @@
 
 
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1ac5eaf27cc7cc2b6d776f4a21a48c3fc16105a5/media/visual/WORLD%20WAR%20III.png',
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/676be4352db28dfcc1540e562b96ab0e671fbe87/media/visual/ONGOING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7c2891fe2988141378e484ee2756445e3337fe7c/media/visual/WORLD-WAR-III-TOTAL-WAR-AGAINST-SPAIN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/7c2891fe2988141378e484ee2756445e3337fe7c/media/visual/WORLD-WAR-III-NUCLEAR-WAR.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/68202fb8a42209f918a098c59af8dd8c2e4acd56/media/visual/CLEARED.png',
