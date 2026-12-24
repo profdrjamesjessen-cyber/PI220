@@ -13,7 +13,7 @@
     window.PI220_CAROUSEL_IMAGES = [
 
 
-
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/d5bd834139f17012eb1097ddbfe0d7d4d55e02dc/media/visual/PARALLEL%20INDUSTRIES%20220.png-,
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ae11d0ac6c78f3298ac1fdbdb2d9474e9ff6e690/media/visual/SF1-NEO-CORE-NODE-AFATX10-V2-PHOTONIC-REACTOR.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/676be4352db28dfcc1540e562b96ab0e671fbe87/media/visual/ONGOING.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ae11d0ac6c78f3298ac1fdbdb2d9474e9ff6e690/media/visual/node%20run.png',
