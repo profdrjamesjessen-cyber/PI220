@@ -14,7 +14,7 @@
 
 
 
-
+       'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/5d1e3365e93763bcc2aadceb16c126750f41d878/media/communications/PROF%20DSC%20JESSE%20JESSEN%20MONDAY.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/878c932089a002df87fe2e2dce47a30740ba544a/media/temporal/PROF%20DSC%20JESSEN.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/1353c4f8a03d102239a09f9dbb3ae8382fbb72b9/media/temporal/PROF%20DSC%20J%20J.png',
        'https://raw.githubusercontent.com/profdrjamesjessen-cyber/PI220/ea14cad32e9262902256da2c1066af41ec520fc0/media/visual/PERFECT.png',
